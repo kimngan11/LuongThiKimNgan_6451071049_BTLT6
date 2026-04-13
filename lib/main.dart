@@ -4,6 +4,8 @@ import 'package:btlt6/views/bai1/home_screen_b1.dart';
 import 'package:btlt6/views/bai2/home_screen_b2.dart';
 import 'package:btlt6/views/bai2/profile_screen_b2.dart';
 import 'package:btlt6/views/bai3/home_screen.dart';
+import 'package:btlt6/views/bai4/home_screen_b4.dart';
+import 'package:btlt6/views/bai5/pick_color_screen.dart';
 import 'package:flutter/material.dart';
 
 
@@ -34,6 +36,10 @@ class MyApp extends StatelessWidget {
         '/profile': (context) => const ProfileScreen(),// Định nghĩa route cho ProfileScreen của bài 2
 
         '/bai3': (context) => const HomeScreenBai3(),
+
+        '/bai4': (context) => const HomeScreenBai4(),
+
+        '/bai5': (context) => PickColorScreen(),
       },
     );
   }

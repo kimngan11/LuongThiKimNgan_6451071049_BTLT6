@@ -35,6 +35,22 @@ class MenuScreen extends StatelessWidget {
               },
               child: const Text("Bài 3"),
             ),
+
+            const SizedBox(height: 20),
+            ElevatedButton(
+              onPressed: () {
+                Navigator.pushNamed(context, '/bai4');
+              },
+              child: const Text("Bài 4"),
+            ),
+
+            const SizedBox(height: 20),
+            ElevatedButton(
+              onPressed: () {
+                Navigator.pushNamed(context, '/bai5');
+              },
+              child: const Text("Bài 5"),
+            ),
           ],
         ),
       ),
